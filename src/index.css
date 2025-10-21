@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+@theme {
+    --animate-anim: anim 4s linear infinite alternate;
+
+    @keyframes anim {
+        from {
+            transform: translate(-10%, 10%);
+        }
+
+        to {
+            transform: translate(30%, -30%);
+        }
+    }
+}
+
+
+
+@theme {
+    --animate-move-circle: move-circle 4s linear infinite alternate;
+
+    @keyframes move-circle {
+        from {
+            transform: translate(-20%, 20%);
+        }
+
+        to {
+            transform: translate(10%, -10%);
+        }
+    }
+}
+
+@theme {
+    --animate-skew: skew 4s linear infinite alternate;
+
+    @keyframes skew {
+        from {
+            transform: skew(-15deg);
+        }
+
+        to {
+            transform: skew(15deg);
+        }
+    }
+}
+
+
+
+@theme {
+    --animate-marque: marque 10s linear infinite;
+
+    @keyframes marque {
+        from {
+            transform: translateX(0);
+        }
+
+        to {
+            transform: translateX(-100%);
+        }
+    }
+}
+
+@theme {
+    --animate-rounded: rounded 4s ease infinite alternate;
+
+    @keyframes rounded {
+        from {
+            border-top-left-radius: 30%;
+        }
+
+        to {
+            border-top-left-radius: 50%;
+        }
+    }
+}
+
+@theme {
+    --animate-rotate: rotate 4s ease infinite alternate;
+
+    @keyframes rotate {
+        from {
+            transform: rotate(-15deg);
+        }
+
+        to {
+            transform: rotate(2deg);
+        }
+    }
+}
+
+@theme {
+    --animate-rotate2: rotate2 4s ease infinite alternate;
+
+    @keyframes rotate2 {
+        from {
+            transform: rotate(12deg);
+        }
+
+        to {
+            transform: rotate(-2deg);
+        }
+    }
+}
+
+
+@keyframes load {
+    0% {
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    90% {
+        opacity: 1;
+    }
+
+    100% {
+        opacity: 0;
+    }
+}

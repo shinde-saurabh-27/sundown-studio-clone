@@ -1,0 +1,46 @@
+@font-face {
+  font-family: 'NeueHaasDisplay-Mediu';
+  src: url('./assets/NeueHaasDisplay-Mediu.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: 'NeueRoman';
+  src: url('./assets/NeueHaasDisplay-Roman.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+}
+
+*{
+  font-family: 'NeueHaasDisplay-Mediu', sans-serif;
+}
+
+.part-2 p{
+  font-family: 'NeueRoman', sans-serif;
+}
+.page-3 h4{
+  font-family: 'NeueRoman', sans-serif;
+}
+.project h4{
+  font-family: 'NeueRoman', sans-serif;
+}
+.page-4 h1, .page-4 p{
+  font-family: 'NeueRoman', sans-serif;
+}
+.support-system h4, .support-system p{
+  font-family: 'NeueRoman', sans-serif;
+}
+.footer h1, .footer span, .footer p, .footer input{
+  font-family: 'NeueRoman', sans-serif;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 1000px transparent inset !important;
+  box-shadow: 0 0 0 1000px transparent inset !important;
+  background-color: transparent !important;
+  color: inherit !important;
+}
